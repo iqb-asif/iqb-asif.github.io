@@ -13,7 +13,7 @@ export function AboutPreview() {
             {profile.summary}
           </p>
           <p className="mt-4 text-base md:text-lg text-text-secondary leading-relaxed">
-            Six years across wealth management and institutional reporting made one thing clear:
+            Eight years across wealth management and institutional reporting made one thing clear:
             investment decisions depend on accurate, well-structured data. Automation removes the
             repetitive work — not the analytical thinking.
           </p>

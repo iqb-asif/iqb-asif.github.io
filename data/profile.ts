@@ -25,7 +25,7 @@ export const profile = {
     focus: "UK Pension & Institutional Reporting",
   },
 
-  yearsExperience: "7+",
+  yearsExperience: "8",
 
   targetRoles: [
     "Investment Analyst",
@@ -53,7 +53,7 @@ export const profile = {
     "Benchmark Analysis",
     "Asset Allocation",
     "Institutional Reporting",
-  "Python", "SQL", "PostgreSQL", "Power BI", "VBA", "Power Query",
+  "Python", "SQL", "PostgreSQL", "Power BI", "VBA", "Power Query", "Power Automate",
     "Problem Solving",
     "Data Validation",
     "Workflow Optimization",
@@ -92,7 +92,7 @@ export const profile = {
 };
 
 export const snapshotCards = [
-  { label: "Experience", value: "7+ Years", detail: "Investment Analytics" },
+  { label: "Experience", value: "8 Years", detail: "Investment Analytics" },
   { label: "Current Domain", value: "UK/Ireland Pension Reporting", detail: "Mercer - a Marsh Business" },
   { label: "Technology", value: "Python · SQL · VBA · Power BI", detail: "Automation & BI" },
   { label: "Specialization", value: "Portfolio Analytics", detail: "Performance, benchmarking & Attribution" },

@@ -12,12 +12,12 @@ export const profile = {
   site: "iqbca.github.io",
   profile: "Senior Specialist - Investments",
 
-  recsummary: "I specialize in Workflow Automation and Process Streamlining , using AI, Python, SQL, VBA, Excel, Power Query, and Power BI to turn manual, repetitive processes into efficient and scalable systems. My focus is not just on individual tools, but on understanding the business problem, improving the underlying workflow, automating data and reporting processes, and building dashboards or analytical systems that make everyday work faster, more reliable, and easier to manage.",
+  recsummary: "I specialize in Workflow Automation and Process Streamlining , using AI, Python, SQL, VBA, Excel, Power Query, Power Automate and Power BI to turn manual, repetitive processes into efficient and scalable systems. My focus is not just on individual tools, but on understanding the business problem, improving the underlying workflow, automating data and reporting processes, and building dashboards or analytical systems that make everyday work faster, more reliable, and easier to manage.",
   valueProposition:
     "Building reliable analytics solutions that combine investment expertise with automation, business intelligence, and scalable data workflows.",
 
   summary:
-    "Investment Analytics and Analytics Engineering professional with 6+ years of experience delivering institutional investment reporting, portfolio analytics, benchmark analysis, and workflow automation for UK pension and institutional clients. Experienced in designing scalable analytical solutions using Python, SQL, PostgreSQL, VBA, Power Query, and Power BI to automate reporting, strengthen data quality, and improve operational efficiency.",
+    "Investment Analytics and Analytics Engineering professional with 8 years of experience delivering institutional investment reporting, portfolio analytics, benchmark analysis, and workflow automation for UK pension and institutional clients. Experienced in designing scalable analytical solutions using Python, SQL, PostgreSQL, VBA, Power Query, and Power BI to automate reporting, strengthen data quality, and improve operational efficiency.",
 
   currentRole: {
     company: "Mercer Consulting Pvt Ltd",

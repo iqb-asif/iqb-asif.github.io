@@ -67,7 +67,7 @@ export function SkillsWeb({ className = "" }: { className?: string }) {
 
           // Individual planetary orbit properties
           orbitAngle: angle,
-          orbitRadius: 0.05 + ((i * 17) % 100) / 100 * 0.13,
+          orbitRadius: 0.10 + ((i * 17) % 100) / 100 * 0.18,
           orbitSpeed: (0.003 + (i % 5) * 0.0012) * (i % 2 === 0 ? 1 : -1),
         };
       });
@@ -155,7 +155,7 @@ export function SkillsWeb({ className = "" }: { className?: string }) {
 
             // Orbit becomes stronger as nodes approach the mouse
             const orbitBlend =
-              1 - smoothstep(0, minDimension * 0.28, distance);
+              1 - smoothstep(0, minDimension * 0.38, distance);
 
             // Advance each node's individual orbital angle
             n.orbitAngle += n.orbitSpeed;

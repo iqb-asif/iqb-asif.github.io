@@ -4,7 +4,7 @@ export interface SkillCategory {
 }
 
 export const skillCategories: SkillCategory[] = [
-  { category: "Programming", skills: ["Python", "VBA", "SQL", "Power Query", "Git", "Github"] },
+  { category: "Programming", skills: ["Python", "VBA", "SQL", "Power Query", "Power Automate", "Git", "Github"] },
   { category: "Databases", skills: ["PostgreSQL"] },
   { category: "Platforms & BI", skills: ["Power BI", "Advanced Excel", "Solovis", "Ace MF NXT"] },
   {

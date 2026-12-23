@@ -94,7 +94,7 @@ export const profile = {
 export const snapshotCards = [
   { label: "Experience", value: "8 Years", detail: "Investment Analytics" },
   { label: "Current Domain", value: "UK/Ireland Pension Reporting", detail: "Mercer - a Marsh Business" },
-  { label: "Technology", value: "Python · SQL · VBA · Power BI", detail: "Automation & BI" },
+  { label: "Technology", value: "Python · SQL · VBA · Power BI · Power Automate", detail: "Automation & BI" },
   { label: "Specialization", value: "Portfolio Analytics", detail: "Performance, benchmarking & Attribution" },
   { label: "Flagship Project", value: "Mizan Analytics", detail: "Institutional reporting platform" },
   { label: "Managed Assets", value: "₹100 Cr+", detail: "HNI / UHNI portfolios" },
